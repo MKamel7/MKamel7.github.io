@@ -56,7 +56,7 @@ const en: Content = {
   skipLink: 'Skip to content',
   backToTop: 'Back to top',
   hero: {
-    chip: 'Open to Werkstudent roles and internships · Regensburg',
+    chip: 'Regensburg',
     headline: 'Mo Kamel',
     subline: 'Mechatronics engineer. I make machines think, move, and fail safely.',
     cta: 'View projects',
@@ -235,7 +235,7 @@ const de: Content = {
   skipLink: 'Zum Inhalt springen',
   backToTop: 'Nach oben',
   hero: {
-    chip: 'Offen für Werkstudentenstellen und Praktika · Regensburg',
+    chip: 'Regensburg',
     headline: 'Mo Kamel',
     subline: 'Mechatronikingenieur. Ich entwickle Maschinen, die denken, sich bewegen und im Fehlerfall sicher reagieren.',
     cta: 'Projekte ansehen',
