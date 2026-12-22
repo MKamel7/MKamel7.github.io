@@ -188,7 +188,7 @@ const en: Content = {
         note: 'Equipment maintenance, safety audits, and ISO compliance observation.',
       },
     ],
-    showMore: 'Show {n} earlier roles',
+    showMore: 'Show {n} more roles',
     showLess: 'Show fewer roles',
     awardsHeading: 'Awards',
     awards: [
@@ -367,7 +367,7 @@ const de: Content = {
         note: 'Anlagenwartung, Sicherheitsaudits und Beobachtung der ISO-Konformität.',
       },
     ],
-    showMore: '{n} frühere Stationen anzeigen',
+    showMore: '{n} weitere Stationen anzeigen',
     showLess: 'Weniger anzeigen',
     awardsHeading: 'Auszeichnungen',
     awards: [
